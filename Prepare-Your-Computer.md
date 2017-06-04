@@ -11,7 +11,7 @@ Examples:
 > **Ubuntu Linux**
 > ```
 > sudo apt-get install npm
-> sudo ln - `which nodejs` /usr/local/bin/node
+> sudo ln -s `which nodejs` /usr/local/bin/node
 > ```
 
 **Windows**
