@@ -1,4 +1,4 @@
-For the most part, setting up the HTML development environment is just like setting up the robot code. If you have not already done so, please [complete that](/FRC2539/pybot/wiki/Prepare-Your-Computer) up to the "Checkout pybot" section, then return here for specialized instructions. **The [Windows Subsystem for Linux](/FRC2539/pybot/wiki/Windows-WSL-Install) is not well suited to running the HTML dashboard. If you want to use it, make sure you do a Hybrid setup.**
+For the most part, setting up the HTML development environment is just like setting up the robot code. If you have not already done so, please [complete that](/FRC2539/pybot/wiki/Prepare-Your-Computer) up to the "Checkout pybot" section, then return here for specialized instructions. _The [Windows Subsystem for Linux](/FRC2539/pybot/wiki/Windows-WSL-Install) is not well suited to running the HTML dashboard. If you want to use it, make sure you do a Hybrid setup._
 
 ### Install Node.js
 **Linux:**  
@@ -22,7 +22,13 @@ Examples:
 **Macintosh OS X**
 1. Visit the [Node.js download page](https://nodejs.org/en/download/)
 2. Download the latest LTS Macintosh installer
-3. Install the package to your system
+3. Open the package and select the default options
+4. Visit the [getopt download page](http://rudix.org/packages/getopt.html)
+5. Download the getopt package for your version of OS X
+6. Open the package
+7. Accept the default options
+
+_If an alert appears telling you that the package is blocked because it comes from an unknown developer, open 'Security & Privacy'. At the bottom of the 'General' tab you will see a message about the file being blocked. Click the button labeled 'Open Anyway'_
 
 ### Setup Your Environment
 
