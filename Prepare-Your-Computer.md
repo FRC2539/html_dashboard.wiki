@@ -41,4 +41,4 @@ Examples:
 6. `npm install nw`
 7. `py -m pip install pynetworktables2js`
 
-**Congratulations. Your code repository is completely set up. Now you can [[run the program]].**
+**Congratulations. Your code repository is completely set up. Now you can [[start the dashboard]].**
