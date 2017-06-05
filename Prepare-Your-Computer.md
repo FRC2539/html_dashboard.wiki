@@ -33,3 +33,12 @@ Examples:
 4. `direnv allow`
 
 **Windows Native**
+1. Launch 'Git Bash'
+2. `cd Documents/code`
+3. `git clone https://github.com/frc2539/html_dashboard`
+4. Open Powershell or Command Prompt
+5. `cd Documents\code\html_dashboard`
+6. `npm install nw`
+7. `py -m pip install pynetworktables2js`
+
+**Congratulations. Your code repository is completely set up. Now you can [[run the program]].**
