@@ -4,9 +4,9 @@
 3. `./run.ps1`
 
 Or
+
 1. Open the `code` folder in the file browser
-2. Right-click on `run.ps1` and choose 'Run with PowerShell'
-3. Answer 'Y' when prompted if you want to change the Windows execution policy
+2. Double-click on `run.bat`
 
 ### Everything Else
 1. Open your terminal
