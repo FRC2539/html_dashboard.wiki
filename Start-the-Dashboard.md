@@ -10,7 +10,7 @@ Or
 
 ### Everything Else
 1. Open your terminal
-2. `cd ~/code`
+2. `cd ~/code/html_dashboard`
 3. `./run.sh`
 
 If you are developing, you may wish to run the dashboard in a browser with a complete set of developer tools instead of the node-webkit window. You can do this by passing the `--debug` flag to the `run.sh` script, which will start only the server and leave it running in your console so you can see the connection information.
