@@ -31,5 +31,4 @@ If you make changes to the dashboard's code, you do not need to restart the serv
 
 ### Connectivity Troubleshooting
 On rare occasion, the html_dashboard will not be able to connect to the robot. This issue can be fixed by following the steps for installation on this website:
-
 https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
