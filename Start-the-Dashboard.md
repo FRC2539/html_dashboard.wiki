@@ -28,3 +28,7 @@ If you don't wish to have the dashboard blocking your console, you can start it 
 Once the server is running, you can view the dashboard by navigating your browser to http://localhost:2539
 
 If you make changes to the dashboard's code, you do not need to restart the server. Simply refresh the page in your browser to see the updated dashboard.
+
+### Connectivity Troubleshooting
+On rare occasion, the html_dashboard will not be able to connect to the robot. This issue can be fixed by following the steps for installation on this website:
+https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
