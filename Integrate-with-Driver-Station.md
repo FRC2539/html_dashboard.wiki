@@ -36,7 +36,9 @@ Before beginning the steps below, make sure you have [installed the latest drive
 3. Select "Default" in the 'Dashboard Type' dropdown, if it isn't already.
 4. Exit the Driver Station
 4. Open Notepad
-5. Use File > Open... to open 'C:\Users\Public\Documents\FRC\FRC DS Data Storage.ini'
-6. Update the existing `DashboardCmdLine` value with the path you got in step 9 above, keeping the double quotes
-7. Save your changes
-8. Restart the Driver Station
+5. Choose 'Open...' from the 'File' menu
+6. Change the filter from 'Text Documents (\*.txt)' to 'All Files (\*.\*)'
+7. Open 'C:\Users\Public\Documents\FRC\FRC DS Data Storage.ini'
+8. Update the existing `DashboardCmdLine` value with the path you copied in step 9 above, keeping the double quotes
+9. Save your changes
+10. Restart the Driver Station
