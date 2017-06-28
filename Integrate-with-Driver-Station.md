@@ -23,7 +23,7 @@ Before beginning the steps below, make sure you have [installed the latest drive
 2. `mkdir Documents/code`
 3. `cd Documents/code`
 4. `git clone https://github.com/frc2539/html_dashboard`
-5. Open Powershell or Command Prompt
+5. Open Powershell
 6. `cd Documents\code\html_dashboard`
 7. `npm install nw`
 8. `py -m pip install pynetworktables2js`
