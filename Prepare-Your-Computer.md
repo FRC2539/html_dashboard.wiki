@@ -18,6 +18,8 @@ Examples:
 1. Visit the [Node.js download page](https://nodejs.org/en/download/)
 2. Download the installer for the current LTS release that matches your system architecture. If you do not know your processor type, download the 32-bit version.
 3. Run the installer and select the default options
+4. Download [Bonjour for Windows](https://support.apple.com/kb/DL999)
+5. Run the downloaded installer
 
 **Windows Subsystem for Linux (Hybrid)**  
 1. Complete the steps under **Windows** above
